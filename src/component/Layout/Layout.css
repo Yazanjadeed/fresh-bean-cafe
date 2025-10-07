@@ -1,0 +1,9 @@
+/* Layout.css */
+.layout {
+  min-height: 100vh;
+}
+
+.main-content {
+  padding-top: 80px; /* Space for fixed navbar */
+  min-height: calc(100vh - 80px);
+}

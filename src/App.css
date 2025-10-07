@@ -1,0 +1,21 @@
+/* Add this to your index.css or App.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Remove all link underlines */
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}

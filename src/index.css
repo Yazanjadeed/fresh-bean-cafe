@@ -1,0 +1,37 @@
+:root {
+  --primary-brown: #8B4513;
+  --light-brown: #A0522D;
+  --cream: #F5F5DC;
+  --gold: #D4AF37;
+  --dark-text: #2C1810;
+  --white: #FFFFFF;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--cream);
+  color: var(--dark-text);
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Remove all link underlines */
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
